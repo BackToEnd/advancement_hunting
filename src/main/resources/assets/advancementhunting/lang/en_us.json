@@ -1,0 +1,13 @@
+{
+  "itemGroup.advancementhunting": "Example Mod Tab",
+  "block.advancementhunting.example_block": "Example Block",
+  "item.advancementhunting.example_item": "Example Item",
+
+  "advancementhunting.configuration.title": "Advancement Hunting Configs",
+  "advancementhunting.configuration.section.advancementhunting.common.toml": "Advancement Hunting Configs",
+  "advancementhunting.configuration.section.advancementhunting.common.toml.title": "Advancement Hunting Configs",
+  "advancementhunting.configuration.items": "Item List",
+  "advancementhunting.configuration.logDirtBlock": "Log Dirt Block",
+  "advancementhunting.configuration.magicNumberIntroduction": "Magic Number Text",
+  "advancementhunting.configuration.magicNumber": "Magic Number"
+}
