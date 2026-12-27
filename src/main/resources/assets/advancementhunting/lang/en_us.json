@@ -9,5 +9,14 @@
   "advancementhunting.configuration.items": "Item List",
   "advancementhunting.configuration.logDirtBlock": "Log Dirt Block",
   "advancementhunting.configuration.magicNumberIntroduction": "Magic Number Text",
-  "advancementhunting.configuration.magicNumber": "Magic Number"
+  "advancementhunting.configuration.magicNumber": "Magic Number",
+
+  "advancementhunting.config.common.general": "General",
+  "advancementhunting.config.common.general.default_mode": "Default Game Mode",
+  "advancementhunting.config.common.general.default_start_count": "Default Starting Advancements Count",
+  "advancementhunting.config.common.points": "Default Point Rewards",
+  "advancementhunting.config.common.points.root": "Default Root Completion Awards",
+  "advancementhunting.config.common.points.regular": "Default Advancement Completion Awards",
+  "advancementhunting.config.common.points.goal": "Default Goal Completion Awards",
+  "advancementhunting.config.common.points.challenge": "Default Challenge Completion Awards"
 }
